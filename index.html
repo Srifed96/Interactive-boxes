@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YAY! It's BOGO</title>
+
+  <!-- Google font -->
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"> -->
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-label="BOGO Offer">
+        <div class="title__grid"><span style="color: lightgray;">──────</span><h1 class="title">YAY! It’s BOGO</h1><span style="color: lightgray;">──────</span></div>
+  
+
+      <!-- Option 1 -->
+      <article class="option option--compact option--active" data-price="10">
+        <label class="option__label">
+          <input class="option__radio" type="radio" name="unit" checked>
+          <div class="option__left">
+            <div class="option__title-row">
+              <span class="option__unit">1 Unit</span>
+              <span class="pill">10% Off</span>
+            </div>
+            <p class="option__sub">Standard Price</p>
+          </div>
+
+          <div class="option__right">
+            <div class="price">$10.00 USD</div>
+            <div class="old-price">$24.00 USD</div>
+          </div>
+        </label>
+      </article>
+
+      <!-- Option 2 (expanded) -->
+      <article class="option" data-price="18">
+        <div class="ribbon">MOST POPULAR</div>
+        <label class="option__label">
+          <input class="option__radio" type="radio" name="unit">
+          <div class="option__left">
+            <div class="option__title-row">
+              <span class="option__unit">2 Unit</span>
+              <span class="pill">20% Off</span>
+            </div>
+
+            <!-- expanded controls -->
+            <div class="expanded" aria-hidden="true">
+              <div class="row">
+                <div class="row__index">#1</div>
+                <select class="select">
+                  <option>S</option>
+                  <option>M</option>
+                  <option>L</option>
+                </select>
+                <select class="select">
+                  <option>Black</option>
+                  <option>White</option>
+                </select>
+              </div>
+
+              <div class="row">
+                <div class="row__index">#2</div>
+                <select class="select">
+                  <option>S</option>
+                  <option>M</option>
+                </select>
+                <select class="select">
+                  <option>Colour</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="option__right">
+            <div class="price">$18.00 USD</div>
+            <div class="old-price">$24.00 USD</div>
+          </div>
+        </label>
+      </article>
+
+      <!-- Option 3 -->
+      <article class="option option--compact" data-price="24">
+        <label class="option__label">
+          <input class="option__radio" type="radio" name="unit">
+          <div class="option__left">
+            <div class="option__title-row">
+              <span class="option__unit">3 Unit</span>
+              <span class="pill">30% Off</span>
+            </div>
+          </div>
+
+          <div class="option__right">
+            <div class="price">$24.00 USD</div>
+            <div class="old-price">$24.00 USD</div>
+          </div>
+        </label>
+      </article>
+
+      <div class="bottom-row">
+        <div class="delivery">Free Delivery</div>
+        <div class="total">Total : <strong id="total">$18.00 USD</strong></div>
+      </div>
+
+      <button class="cta">+ Add to Cart</button>
+      <div class="powered">@ Powered by Pumper</div>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
